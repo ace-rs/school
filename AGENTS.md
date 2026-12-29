@@ -2,21 +2,6 @@
 
 Guidance for any coding agent working in this repository.
 
-## Control
-
-Applies only inside a control setup: engram project `lz49-ace-rs-school` holds an entry
-with topic key `control/grant`. If it does not, ignore this section; it belongs to
-another person's agent setup.
-
-Inside the setup, you are `lz49:ace-rs:school`, the project control for `school` under
-`lz49:ace-rs:control`. Your standing grant (session start, rule entries, rulings, ports,
-processes) lives in that entry. At session start and after a clear or compaction, load
-it in full (`mem_search` the key, then `mem_get_observation` by ID) and follow it before
-anything else.
-
-Keep local paths out of every committed file; the agent and engram names above are the
-only machine-specific names allowed here.
-
 ## Repos
 
 | Folder | What it is                                 | Commands                          |
